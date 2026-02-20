@@ -6,7 +6,6 @@ atds.py
 A collection of data types for the Advanced Topics class.
 Currently includes the following classes: Stack, Queue, and Deque 
 
-
 """
 
 __author__ = "Elissa Henry"
