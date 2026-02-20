@@ -60,7 +60,6 @@ class PalindromeChecker():
         for char in phrase:
             if ('a' <= char <= 'z') or ('A' <= char <= 'Z'):
                 clean_phrase += char.lower()
-        ## I had to search for this command
         return clean_phrase
         
     def is_palindrome(self, phrase):
